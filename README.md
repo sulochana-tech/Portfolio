@@ -1,5 +1,7 @@
 # Sulochana Pokhrel — Portfolio
 
+🌐 Live Portfolio: https://portfolio-kappa-hazel-16.vercel.app/
+
 A responsive dark-themed React + Vite portfolio.
 
 ## Requirements
@@ -11,7 +13,7 @@ A responsive dark-themed React + Vite portfolio.
 npm install
 npm run dev
 ```
-Open the local URL printed by Vite https://portfolio-kappa-hazel-16.vercel.app/.
+
 
 ## Production build
 ```bash
