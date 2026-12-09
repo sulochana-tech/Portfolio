@@ -11,7 +11,7 @@ A responsive dark-themed React + Vite portfolio.
 npm install
 npm run dev
 ```
-Open the local URL printed by Vite (usually http://localhost:5173).
+Open the local URL printed by Vite https://portfolio-kappa-hazel-16.vercel.app/.
 
 ## Production build
 ```bash
