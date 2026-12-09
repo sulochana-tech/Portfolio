@@ -1,0 +1,41 @@
+/* Design tokens. Change the look of the whole site from here. */
+:root {
+  color-scheme: dark;
+
+  /* Colour: cool ink, warm paper text, one rhododendron accent */
+  --bg: #0b1114;
+  --surface: #11191d;
+  --line: #1f2b31;
+  --line-strong: #2e3d45;
+  --text: #ebe8e1;
+  --text-muted: #9aa5ab;
+  --text-faint: #6f7b82;
+  --accent: #e8838f;
+  --accent-soft: rgba(232, 131, 143, 0.14);
+
+  /* Contribution scale */
+  --level-0: #151f24;
+  --level-1: #3a2b32;
+  --level-2: #6e3f4b;
+  --level-3: #a95967;
+  --level-4: #e8838f;
+
+  /* Type */
+  --font-display: 'Instrument Serif', 'Iowan Old Style', Georgia, serif;
+  --font-body: 'Hanken Grotesk Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  --step--1: 0.875rem;
+  --step-0: 1rem;
+  --step-1: 1.1875rem;
+  --step-2: clamp(1.5rem, 1.2rem + 1vw, 1.875rem);
+  --step-3: clamp(2rem, 1.5rem + 2vw, 2.75rem);
+  --step-hero: clamp(3.25rem, 1.8rem + 7.5vw, 7rem);
+
+  /* Space and layout */
+  --container: 1080px;
+  --gutter: clamp(1.25rem, 5vw, 2.5rem);
+  --section-gap: clamp(4.5rem, 10vw, 8rem);
+  --radius: 6px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
